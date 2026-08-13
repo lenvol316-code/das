@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.head{
+    align-items: center;
+    display: flex;
+    padding: 1px;
+}
+.logo{
+    margin-right:400px;
+    display: flex;
+    background-color: #f7f2f2;
+    gap:5px;
+}
+.abc{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    padding-right:10px;
+
+}
+a{
+    text-decoration: none;
+    color: black;
+
+}
+.about{
+    padding: 10px;
+}
+.footer{
+    background-color: rgb(24, 24, 23);
+    color: rgb(232, 216, 216);
+    padding: 1rem;
+}
